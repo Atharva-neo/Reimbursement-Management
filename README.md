@@ -6,9 +6,7 @@ Manage multi-level approvals
 Support flexible approval rules
 Core Features
 Authentication & User Management
-On first login/signup:
-○ A new Company (in the environment selected country’s currency should
-get set) and Admin User are auto-created.
+On first login/signup:y 
 Admin can:
 ○ Create Employees & Managers.
 ○ Assign and change roles → Employee, Manager.
